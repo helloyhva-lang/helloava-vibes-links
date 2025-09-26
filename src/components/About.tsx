@@ -1,9 +1,7 @@
 import { Card } from "@/components/ui/card";
 import { Heart, Music, Sparkles } from "lucide-react";
-
 const About = () => {
-  return (
-    <section className="py-20 px-6">
+  return <section className="py-20 px-6">
       <div className="max-w-4xl mx-auto">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold mb-4 bg-gradient-hero bg-clip-text text-transparent">
@@ -39,11 +37,7 @@ const About = () => {
           </div>
 
           <div className="prose prose-invert max-w-none text-center">
-            <p className="text-lg leading-relaxed text-foreground mb-6">
-              HelloAva adalah seorang penyanyi dan pencipta lagu yang menciptakan musik sebagai pengingat harian. 
-              Dengan 1 album berjudul "Pengingat Harian" yang terdiri dari 5 lagu, dan 5 single lainnya, 
-              Ava menghadirkan total 10 lagu yang siap menemani hari-harimu.
-            </p>
+            <p className="text-lg leading-relaxed text-foreground mb-6">HelloAva memiliki lagu sebagai pengingat harian. Dengan 1 album berjudul "journey of the lamb" dan single lainnya, Ava menghadirkan lagu yang siap menemani hari-harimu. Inspirasinya sebagain besar adalah dari bible untuk pengingat harian, serta lagu sebagai cerita hariannya, sebagai penyemangat.</p>
             
             <p className="text-muted-foreground">
               Setiap lagu diciptakan dengan harapan bisa menjadi pengingat untuk momen-momen spesial dalam hidup. 
@@ -60,8 +54,6 @@ const About = () => {
           </div>
         </Card>
       </div>
-    </section>
-  );
+    </section>;
 };
-
 export default About;
