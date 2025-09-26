@@ -2,6 +2,7 @@ import Hero from "@/components/Hero";
 import MusicSection from "@/components/MusicSection";
 import StreamingLinks from "@/components/StreamingLinks";
 import About from "@/components/About";
+import Contact from "@/components/Contact";
 
 const Index = () => {
   return (
@@ -10,6 +11,7 @@ const Index = () => {
       <About />
       <MusicSection />
       <StreamingLinks />
+      <Contact />
     </div>
   );
 };
