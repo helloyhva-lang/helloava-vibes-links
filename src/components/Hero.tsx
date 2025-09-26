@@ -15,8 +15,7 @@ const Hero = () => {
           HelloAva
         </h1>
         
-        <p className="text-xl md:text-2xl mb-8 animate-in slide-in-from-bottom-8 duration-1000 delay-200 text-fuchsia-100">Penyanyi · Lagu · Lagu-lagu ini dibuat untuk ku dengarkan sendiri sebagai pengingat harian, kalau kamu merasa nyambung, silakan masukkan  ke playlist kamu
-Lagu-lagu ini dibuat untuk ku dengarkan sendiri sebagai pengingat harian, kalau kamu merasa nyambung, silakan masukkan  ke playlist kamu</p>
+        
         
         <div className="flex flex-col sm:flex-row gap-4 justify-center animate-in slide-in-from-bottom-8 duration-1000 delay-500">
           <button className="px-8 py-4 bg-gradient-hero text-primary-foreground rounded-lg font-semibold hover:shadow-glow transition-all duration-300 hover:scale-105">
