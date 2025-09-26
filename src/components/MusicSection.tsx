@@ -5,7 +5,7 @@ const MusicSection = () => {
   const album = {
     title: "Pengingat Harian",
     year: "2024",
-    songs: ["Pagi yang Cerah", "Langkah Kecil", "Mimpi dalam Siang", "Senja yang Hangat", "Malam yang Tenang"]
+    songs: ["Pagi yang Cerah", "Langkah Kecil", "Paradoks Semesta", "Senja yang Hangat", "Malam yang Tenang"]
   };
   const singles = ["Harapan Baru", "Jejak Langkah", "Cahaya Hati", "Rindu Masa Lalu", "Esok yang Indah"];
   return <section className="py-20 px-6">
