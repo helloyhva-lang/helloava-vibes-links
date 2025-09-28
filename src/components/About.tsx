@@ -37,7 +37,9 @@ const About = () => {
           </div>
 
           <div className="prose prose-invert max-w-none text-center">
-            <p className="text-lg leading-relaxed text-foreground mb-6">HelloAva memiliki lagu sebagai pengingat harian. Dengan 1 album berjudul "journey of the lamb" dan single lainnya, Ava menghadirkan lagu yang siap menemani hari-harimu. Inspirasinya sebagain besar adalah dari bible untuk pengingat harian, serta lagu sebagai cerita hariannya, sebagai penyemangat.</p>
+            <p className="text-lg leading-relaxed text-foreground mb-4">HelloAva memiliki lagu sebagai pengingat harian, terdapat album dan single yang siap menemani hari-harimu. Lagu-lagu ini dibuat untuk ku dengarkan sehari-hari, dari firman Tuhan, pengingat harian, cerita dan penyemangat.</p>
+            
+            <p className="text-sm text-muted-foreground mb-6">HelloAva has songs as daily reminders, with albums and singles ready to accompany your days. These songs are made for me to listen to daily, from God's word, daily reminders, stories and encouragement.</p>
             
             <p className="text-muted-foreground">
               Setiap lagu diciptakan dengan harapan bisa menjadi pengingat untuk momen-momen spesial dalam hidup. 

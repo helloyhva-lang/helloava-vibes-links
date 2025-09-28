@@ -5,12 +5,12 @@ const MusicSection = () => {
   const albums = [
     {
       title: "Journey of the Lamb",
-      year: "2024",
+      year: "2025",
       songs: ["Paradoks Semesta", "Apa Kabar Semesta", "Jelajahi Semesta", "Kasihi Musuhmu", "Mengampuni"]
     },
     {
       title: "Hyva",
-      year: "2024", 
+      year: "2025", 
       songs: ["Homeward", "My Medicine", "Sovereign", "Up", "Scars to Light", "Origin"]
     }
   ];
@@ -76,7 +76,7 @@ const MusicSection = () => {
                       </div>
                       <div>
                         <h5 className="font-semibold">{single}</h5>
-                        <p className="text-sm text-muted-foreground">Single • 2024</p>
+                        <p className="text-sm text-muted-foreground">Single • 2025</p>
                       </div>
                     </div>
                     <Play className="w-5 h-5 text-primary opacity-0 group-hover:opacity-100 transition-opacity" />
