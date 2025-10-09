@@ -1,6 +1,6 @@
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { Music, Play } from "lucide-react";
+import { Music, Play, Headphones } from "lucide-react";
 const MusicSection = () => {
   const albums = [
     {
@@ -83,6 +83,14 @@ const MusicSection = () => {
                   </div>
                 </Card>
               ))}
+            </div>
+          </div>
+          
+          {/* Call to Action */}
+          <div className="mt-16 text-center">
+            <div className="inline-flex items-center gap-3 px-8 py-4 bg-gradient-hero/10 rounded-full border border-primary/20">
+              <Headphones className="w-5 h-5 text-primary" />
+              <span className="text-foreground font-medium">dan lagu lainnya cari di music streaming favorite mu</span>
             </div>
           </div>
         </div>
