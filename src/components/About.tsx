@@ -15,7 +15,7 @@ const About = () => {
               <div className="w-16 h-16 bg-gradient-hero rounded-full flex items-center justify-center mx-auto mb-4">
                 <Music className="w-8 h-8 text-primary-foreground" />
               </div>
-              <h3 className="font-bold text-lg mb-2">10 Lagu</h3>
+              <h3 className="font-bold text-lg mb-2">Lagu</h3>
               <p className="text-muted-foreground text-sm">1 Album + 5 Singles</p>
             </div>
             
